@@ -6,7 +6,6 @@ Final project, Group 6. Goal: classify natural and urban scene photographs into 
 Dataset: [Intel Image Classification (Kaggle)](https://www.kaggle.com/datasets/puneet6060/intel-image-classification)
 — 14,034 training and 3,000 test images (150×150 RGB JPEG), plus 7,301 unlabeled images that we do not use.
 
-**Team:** Arshak Zatikyan, Arnak Muradyan, Ani Virabyan, Sokrat Arakelyan, Robert Adamyan
 
 ## Project structure
 
